@@ -1,0 +1,27 @@
+= About =
+Physically Based Rendering (PBR), a modern approach to the photorealistic image synthesis problem,
+became the most popular conception among computer graphics developers.
+It has to use state-of-the-art techniques and excessive hardware resources to make
+rendering result physically accurate as possible.
+
+As well as Monte-Carlo integration reduces the human factor in the rendering process,
+PhyShader is going to reduce the human factor in the shading process.
+The main PhyShader goals are to provide simple, robust and flexible
+tools to create complex realistic materials.
+
+PhyShader for Mantra is an implementation of the concept
+in VEX, an embedded langauge of SideFX Houdini animation tools.
+
+= Philosophy =
+PhyShader is a research project. It is intended to find reliable solutions
+to achieve the goals.
+
+PhyShader is not an uber-material, but it consist of comprehensive modules.
+Each of them represents only a solution to certain problem with a limited set of parameters.
+The parameters of PhySurface are aimed to describe all possible cases of a simple surface.
+It is well combined with physical correctness and ease of use, but still very powerfull
+for artists due to its modularity.
+
+Opposite classic approach PhyShader makes shading artist think about what
+surface consist of except what it is looks like. It allows to create
+reliable materials very fast even without visualisation tracking.
